@@ -22,7 +22,7 @@ Passionate about building real-world software, intelligent AI-powered applicatio
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="YOUR_LINKEDIN_LINK" target="blank">
+<a href="https://www.linkedin.com/in/vivek-reddy-sathi-04b646328/" target="blank">
 <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
 </a>
 <a href="https://github.com/SathiVivekReddy123" target="blank">
